@@ -1,0 +1,102 @@
+[
+  {
+    "recordType": "game_summary",
+    "gameBaseId": "108422",
+    "gameName": "明日方舟：终末地（PC版）",
+    "gameUrl": "https://www.biligame.com/detail/?id=108422",
+    "gameOperator": "鹰角塔罗斯",
+    "gameGradeRaw": 6.9,
+    "gameCommentCountReported": 7642,
+    "origin": "input",
+    "status": "complete",
+    "stopReason": "page_limit_reached",
+    "reviewPagesScanned": 1,
+    "reviewPageCountReported": 765,
+    "sampledReviews": 10,
+    "reviewsWithText": 10,
+    "validRatingCount": 10,
+    "ratingRawCounts": {
+      "2": 2,
+      "6": 4,
+      "10": 4
+    },
+    "observedSampleRatingStats": {
+      "scale": "2-10",
+      "mean": 6.8,
+      "median": 6,
+      "min": 2,
+      "max": 10
+    },
+    "ratingScale": "2-10",
+    "taggedClaimCounts": {
+      "ux_claim": 1,
+      "monetisation_claim": 5,
+      "positive_feedback": 1,
+      "other": 3,
+      "unclassified": 1
+    },
+    "topIssueKeys": [
+      "monetisation_claim:抽卡 (4)",
+      "monetisation_claim:付费 (1)",
+      "ux_claim:肝 (1)"
+    ],
+    "reviewsNeedingReview": 2,
+    "duplicateReviewsSkipped": 0,
+    "quarantinedReviews": 0,
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "samplingLimitations": "Bounded sample of accessible public game reviews from the first pages in provider order; not all reviews, not representative of all players. Tags are reviewer claims, not verified defects.",
+    "collectedAt": "2026-12-01T08:56:48.395Z"
+  },
+  {
+    "recordType": "game_summary",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "gameUrl": "https://www.biligame.com/detail/?id=101772",
+    "gameOperator": "鹰角网络",
+    "gameGradeRaw": 7.5,
+    "gameCommentCountReported": 258811,
+    "origin": "input",
+    "status": "complete",
+    "stopReason": "page_limit_reached",
+    "reviewPagesScanned": 1,
+    "reviewPageCountReported": 25882,
+    "sampledReviews": 12,
+    "reviewsWithText": 12,
+    "validRatingCount": 12,
+    "ratingRawCounts": {
+      "2": 2,
+      "6": 3,
+      "10": 7
+    },
+    "observedSampleRatingStats": {
+      "scale": "2-10",
+      "mean": 7.667,
+      "median": 10,
+      "min": 2,
+      "max": 10
+    },
+    "ratingScale": "2-10",
+    "taggedClaimCounts": {
+      "bug_claim": 1,
+      "balance_claim": 1,
+      "monetisation_claim": 2,
+      "positive_feedback": 6,
+      "feature_request": 4,
+      "other": 5,
+      "stability_claim": 1,
+      "localisation_claim": 1,
+      "ux_claim": 1
+    },
+    "topIssueKeys": [
+      "monetisation_claim:抽卡 (2)",
+      "balance_claim:平衡 (1)",
+      "bug_claim:异常 (1)"
+    ],
+    "reviewsNeedingReview": 4,
+    "duplicateReviewsSkipped": 0,
+    "quarantinedReviews": 0,
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "samplingLimitations": "Bounded sample of accessible public game reviews from the first pages in provider order; not all reviews, not representative of all players. Tags are reviewer claims, not verified defects.",
+    "collectedAt": "2026-12-01T08:56:50.044Z"
+  }
+]

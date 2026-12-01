@@ -1,0 +1,321 @@
+[
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "108422",
+    "gameName": "明日方舟：终末地（PC版）",
+    "issueCategory": "monetisation_claim",
+    "issuePhraseKey": "抽卡",
+    "observedUniqueReviews": 4,
+    "supportingCommentNos": [
+      "CM2126443344711258112",
+      "CM2125563028660424704",
+      "CM2126557413929783296",
+      "CM2125603856925724672"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 10,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:48.355Z",
+    "observedSampleShare": 0.4
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "108422",
+    "gameName": "明日方舟：终末地（PC版）",
+    "issueCategory": "monetisation_claim",
+    "issuePhraseKey": "付费",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM2126691231567319040"
+    ],
+    "reviewsNeedingReview": 0,
+    "sampleBaseReviews": 10,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:48.355Z",
+    "observedSampleShare": 0.1
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "108422",
+    "gameName": "明日方舟：终末地（PC版）",
+    "issueCategory": "positive_feedback",
+    "issuePhraseKey": "不错",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM2126557413929783296"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 10,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:48.355Z",
+    "observedSampleShare": 0.1
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "108422",
+    "gameName": "明日方舟：终末地（PC版）",
+    "issueCategory": "ux_claim",
+    "issuePhraseKey": "肝",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM2125833515382738944"
+    ],
+    "reviewsNeedingReview": 0,
+    "sampleBaseReviews": 10,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:48.355Z",
+    "observedSampleShare": 0.1
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "positive_feedback",
+    "issuePhraseKey": "不错",
+    "observedUniqueReviews": 4,
+    "supportingCommentNos": [
+      "CM1997713191341264896",
+      "CM2121450909992095744",
+      "CM2127264342893268992",
+      "CM2124511159787851776"
+    ],
+    "reviewsNeedingReview": 3,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.3333
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "feature_request",
+    "issuePhraseKey": "希望",
+    "observedUniqueReviews": 3,
+    "supportingCommentNos": [
+      "CM1322807938494107648",
+      "CM2121450909992095744",
+      "CM1577689140617678848"
+    ],
+    "reviewsNeedingReview": 0,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.25
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "feature_request",
+    "issuePhraseKey": "能不能",
+    "observedUniqueReviews": 3,
+    "supportingCommentNos": [
+      "CM1322807938494107648",
+      "CM2121450909992095744",
+      "CM2127264342893268992"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.25
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "positive_feedback",
+    "issuePhraseKey": "好玩",
+    "observedUniqueReviews": 3,
+    "supportingCommentNos": [
+      "CM1322807938494107648",
+      "CM2121450909992095744",
+      "CM1322835349390626816"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.25
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "monetisation_claim",
+    "issuePhraseKey": "抽卡",
+    "observedUniqueReviews": 2,
+    "supportingCommentNos": [
+      "CM1997713191341264896",
+      "CM1322835349390626816"
+    ],
+    "reviewsNeedingReview": 2,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.1667
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "balance_claim",
+    "issuePhraseKey": "平衡",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM1997713191341264896"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.0833
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "bug_claim",
+    "issuePhraseKey": "异常",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM1997713191341264896"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.0833
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "feature_request",
+    "issuePhraseKey": "建议",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM1322807938494107648"
+    ],
+    "reviewsNeedingReview": 0,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.0833
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "localisation_claim",
+    "issuePhraseKey": "配音",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM2124511159787851776"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.0833
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "monetisation_claim",
+    "issuePhraseKey": "氪金",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM1322835349390626816"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.0833
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "positive_feedback",
+    "issuePhraseKey": "喜欢",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM2121450909992095744"
+    ],
+    "reviewsNeedingReview": 0,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.0833
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "positive_feedback",
+    "issuePhraseKey": "良心",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM1997713191341264896"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.0833
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "stability_claim",
+    "issuePhraseKey": "进不去",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM2127264342893268992"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.0833
+  },
+  {
+    "recordType": "issue_observation_group",
+    "gameBaseId": "101772",
+    "gameName": "明日方舟",
+    "issueCategory": "ux_claim",
+    "issuePhraseKey": "引导",
+    "observedUniqueReviews": 1,
+    "supportingCommentNos": [
+      "CM2124511159787851776"
+    ],
+    "reviewsNeedingReview": 1,
+    "sampleBaseReviews": 12,
+    "confidence": "reviewer-claim-only",
+    "sampleCompleteness": "bounded-not-exhaustive",
+    "collectionTimestamp": "2026-12-01T08:56:50.006Z",
+    "observedSampleShare": 0.0833
+  }
+]
